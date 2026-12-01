@@ -8,7 +8,7 @@
   color-scheme: dark;
   --ink: #101110;
   --paper: #f8f6ef;
-  --acid: #d9ff58;
+  --accent: #fff;
   --line: #41423e;
   --display: 'Barlow Condensed', Impact, sans-serif;
   font-family: Inter, 'Helvetica Neue', Arial, sans-serif;
@@ -22,7 +22,7 @@ a:hover { text-decoration: underline; text-underline-offset: .25em; }
 img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p, dl, dd { margin: 0; }
 .wrap { width: min(100% - clamp(2.5rem, 10vw, 10rem), 88rem); margin-inline: auto; }
-.skip { position: absolute; left: 1rem; top: -5rem; z-index: 3; background: var(--acid); color: var(--ink); padding: .75rem; }
+.skip { position: absolute; left: 1rem; top: -5rem; z-index: 3; background: var(--accent); color: var(--ink); padding: .75rem; }
 .skip:focus { top: .75rem; }
 .masthead { border-bottom: 1px solid var(--line); }
 .bar, nav, .section-heading, .booking-row { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
@@ -31,7 +31,7 @@ h1, h2, h3, p, dl, dd { margin: 0; }
 nav { gap: clamp(1.2rem, 3vw, 3rem); font-size: .94rem; font-weight: 600; }
 .solid-button, .outline-button { display: inline-flex; justify-content: center; align-items: center; min-height: 2.8rem; padding: .7rem 1.35rem; border-radius: 3px; font-weight: 700; }
 .outline-button { border: 1px solid #858680; }
-.solid-button { color: var(--ink); background: var(--acid); }
+.solid-button { color: var(--ink); background: var(--accent); }
 .solid-button:hover, .outline-button:hover { text-decoration: none; background: var(--paper); color: var(--ink); }
 .hero { isolation: isolate; position: relative; overflow: hidden; background: #581b14; }
 .hero-photo, .hero::after { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
@@ -39,21 +39,21 @@ nav { gap: clamp(1.2rem, 3vw, 3rem); font-size: .94rem; font-weight: 600; }
 .hero::after { content: ''; background: linear-gradient(90deg, rgba(13,13,12,.91), rgba(26,9,7,.65) 41%, rgba(48,8,2,.1) 78%), linear-gradient(0deg, rgba(15,12,11,.7), transparent 35%); }
 .hero-content { padding-block: clamp(3.5rem, 6.2vw, 6.5rem); }
 .eyebrow, .genre { font-family: 'Courier New', monospace; font-size: .875rem; font-weight: 700; letter-spacing: .09em; text-transform: uppercase; }
-.eyebrow { display: flex; align-items: center; gap: .7rem; color: var(--acid); }
+.eyebrow { display: flex; align-items: center; gap: .7rem; color: var(--accent); }
 .signal { display: inline-flex; height: 1rem; align-items: center; gap: 2px; }
 .signal i { width: 3px; height: 36%; background: currentColor; }
 .signal i:nth-child(even) { height: 70%; }
 .signal i:nth-child(3) { height: 100%; }
 h1, h2, h3 { font-family: var(--display); font-weight: 800; text-transform: uppercase; }
 h1 { margin: 1.25rem 0; font-size: clamp(4.8rem, 9.8vw, 9.8rem); line-height: .85; letter-spacing: -.035em; }
-h1 span { color: var(--acid); }
+h1 span { color: var(--accent); }
 .intro { max-width: 26rem; line-height: 1.55; font-size: clamp(1rem, 1.25vw, 1.16rem); text-wrap: pretty; }
 .hero .solid-button { margin-top: 1.6rem; }
 .section { padding-block: clamp(3.25rem, 6vw, 6rem); }
 .section-heading { align-items: flex-end; margin-bottom: 1.8rem; }
 h2 { margin-top: .35rem; font-size: clamp(3.1rem, 5.2vw, 5.2rem); line-height: .95; letter-spacing: -.025em; }
 .text-link { font-size: .95rem; font-weight: 600; text-decoration: underline; text-underline-offset: .38em; }
-.text-link:hover, h3 a:hover { color: var(--acid); }
+.text-link:hover, h3 a:hover { color: var(--accent); }
 .artist-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(1rem, 2.5vw, 2.5rem); }
 .artist-grid article { position: relative; }
 .artist-grid img { width: 100%; aspect-ratio: 1.25; object-fit: cover; object-position: center 30%; }
@@ -64,7 +64,7 @@ h3 a::after { content: ''; position: absolute; inset: 0; }
 dt { font-size: 1.45rem; font-weight: 700; }
 dd { line-height: 1.6; color: #c8c9c1; margin: .45rem 0 1.35rem; padding-bottom: 1.35rem; border-bottom: 1px solid var(--line); }
 dd:last-child { margin-bottom: 0; }
-.booking { background: var(--acid); color: var(--ink); padding-block: 3.5rem; }
+.booking { background: var(--accent); color: var(--ink); padding-block: 3.5rem; }
 .booking .eyebrow { color: inherit; }
 .booking .solid-button { background: var(--ink); color: var(--paper); }
 .booking .solid-button:hover { text-decoration: underline; }
