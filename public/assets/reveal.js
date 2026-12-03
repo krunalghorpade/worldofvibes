@@ -7,7 +7,8 @@
     ".agency-intro", ".story-grid a", ".footer-grid > *", ".page-intro",
     ".case-head", ".case-visual", ".case-copy", ".case-credits", ".next-case",
     ".founder-profile", ".award-entry", ".contact-card", ".team-section",
-    ".story-head", ".story-figure", ".story-inset", ".offering"
+    ".story-head", ".story-figure", ".story-inset", ".offering", ".listing-mast",
+    ".journal-story", ".portfolio-card", ".talent-row"
   ].join(","));
   const observer = new IntersectionObserver(entries => {
     let previousParent;

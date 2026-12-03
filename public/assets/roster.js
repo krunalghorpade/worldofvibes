@@ -4,10 +4,6 @@
   const agency = document.querySelector(".agency");
   const films = Array.from(document.querySelectorAll("video"));
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-  const directory = document.querySelector("#artists");
-  const indexLink = document.querySelector(".index-link");
-  let returnRoute = home.id;
-
   const visibleFilms = new Set();
   function updatePlayback() {
     for (const film of films) {
@@ -31,18 +27,17 @@
   function render(moveFocus) {
     const route = location.hash.slice(1);
 
-    const target = route ? document.getElementById(route === "work" ? "projects" : route) : home;
-    const section = target && target.matches(".agency-row, .release-project") ? target : null;
+    if (["artists", "articles", "projects"].includes(route)) {
+      location.replace("/" + route + "/");
+      return;
+    }
+    const aliases = { booking: "connect", work: "projects" };
+    const target = document.getElementById(aliases[route] || route) || home;
+    const section = target && target.matches(".agency-row, .release-project, #connect") ? target : null;
     const view = views.includes(target) ? target : home;
     for (const item of views) item.hidden = item !== view;
     document.body.classList.toggle("home-view", view === home);
-    agency.hidden = view !== home && view !== directory;
-    if (view !== directory) returnRoute = section ? section.id : view.id;
-
-    const isIndex = view === directory;
-    indexLink.href = isIndex ? "#" + returnRoute : "#artists";
-    indexLink.firstChild.textContent = isIndex ? "Back " : "Artists ";
-    indexLink.querySelector("span").textContent = isIndex ? "↙" : "↗";
+    agency.hidden = view !== home;
     const title = section ? section.querySelector("h2, h3") : view.querySelector("h1");
     document.title = view === home && !section ? "World of Vibes — Artists & Live Events" : title.textContent + " — World of Vibes";
     if (moveFocus) title.focus({ preventScroll: true });
