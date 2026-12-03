@@ -50,6 +50,23 @@ a:hover, summary:hover { text-decoration: underline; text-underline-offset: .2em
 .home-view .mast-nav { right: clamp(14px, 2vw, 36px); top: 1rem; }
 .home-view .still { display: none; }
 .home { margin-inline: calc(-1 * var(--gutter)); }
+.reel-frame { position: relative; overflow: hidden; }
+.reel-frame::after {
+  content: "";
+  position: absolute;
+  inset: -8px;
+  background: url("assets/film-grain.png") repeat;
+  opacity: .065;
+  pointer-events: none;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .reel-frame::after { animation: film-grain .48s step-end infinite; }
+  @keyframes film-grain {
+    25% { transform: translate(-6px, 3px); }
+    50% { transform: translate(2px, -7px); }
+    75% { transform: translate(7px, 5px); }
+  }
+}
 .reel {
   display: block; width: 100%; height: 100vh; height: 100dvh;
   object-fit: cover; background: #080808;
@@ -127,7 +144,7 @@ video::-webkit-media-controls { display: none !important; }
 .more-link { display: inline-block; padding-block: .4rem; }
 .brand-list { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 1.55rem 1rem; align-items: center; }
 .brand-list li { display: grid; place-items: center; min-height: 4.8rem; }
-.brand-list img { max-width: min(100%, 7rem); max-height: 3.4rem; filter: grayscale(1) brightness(1.25); }
+.brand-list img { max-width: min(100%, 7rem); max-height: 3.4rem; }
 .other-brands { font-size: .9rem; font-weight: 450; line-height: 1.5; margin-top: 1.8rem; }
 .story-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 1rem; }
 .story-grid a { text-decoration: none; }
