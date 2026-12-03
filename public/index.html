@@ -8,10 +8,10 @@
   <title>World of Vibes — Artists &amp; Live Events</title>
   <meta name="description" content="Explore the World of Vibes artist roster and get in touch for artist bookings, live events and music production.">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=95f13d5c94">
-  <script defer src="assets/roster.js?v=ed785edbcf"></script>
+  <link rel="stylesheet" href="styles.css?v=6ef99db153">
+  <script defer src="assets/roster.js?v=d7b28c9b91"></script>
 </head>
-<body>
+<body class="home-view">
   <a class="skip" href="#main">Skip to main content</a>
   <header class="masthead">
     <div class="still still-front"><img src="assets/mvp-front-row.webp" alt="A performer reaches down to fans at the front of the stage" width="1320" height="880"></div>
@@ -20,13 +20,15 @@
       <img src="assets/world-of-vibes.png" alt="World of Vibes" width="500" height="73">
       <span>Artists &amp; live events</span>
     </a>
-    <a class="index-link" href="#artists">Index <span aria-hidden="true">↗</span></a>
+    <nav class="mast-nav" aria-label="Main">
+      <a href="#articles">Articles</a>
+      <a class="index-link" href="#artists">Artists <span aria-hidden="true">↗</span></a>
+    </nav>
   </header>
   <main id="main" tabindex="-1">
     <section class="home" id="home" aria-labelledby="reel-title" data-view>
-      <video class="reel" controls muted loop playsinline preload="none" poster="assets/mvp-festival-crowd.webp" aria-labelledby="reel-title">
+      <video class="reel" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="assets/mvp-festival-crowd.webp" aria-labelledby="reel-title">
         <source src="assets/mvp-festival-pune-2025.mp4" type="video/mp4">
-        <a href="assets/mvp-festival-pune-2025.mp4">Watch the MVP Festival Pune 2025 reel</a>
       </video>
       <div class="reel-footer">
         <h1 id="reel-title" tabindex="-1">MVP Festival 2025</h1>
@@ -131,30 +133,59 @@
               <img src="assets/mvp-dj-booth.webp" width="850" height="567" loading="lazy" alt="A DJ performing behind the MVP booth under green stage lights">
             </div>
           </li>
-          <li><h3>Spinnin’ Records</h3><p>World of Vibes produced and published a track that reached more than 100 million views and received an international release on Spinnin’ Records.</p></li>
+          <li id="spinnin-records" class="release-project">
+            <h3 tabindex="-1">Spinnin’ Records</h3>
+            <p>World of Vibes produced and published a track that reached more than 100 million views and received an international release on Spinnin’ Records.</p>
+            <figure class="launch-film">
+              <a href="https://www.youtube.com/watch?v=A8XMO3IGR20&amp;list=RDA8XMO3IGR20&amp;start_radio=1&amp;t=14s" target="_blank" rel="noopener" aria-label="Watch the music video launch aftermovie on YouTube (opens in a new tab)">
+                <video muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="assets/launch-aftermovie.webp" aria-hidden="true">
+                  <source src="assets/launch-aftermovie.mp4" type="video/mp4">
+                </video>
+              </a>
+              <figcaption>Taambdi Chaamdi · Music video launch aftermovie</figcaption>
+            </figure>
+          </li>
           <li><h3>Vatavran House Music</h3></li>
           <li><h3>Fakta House</h3></li>
         </ul>
       </section>
       <section id="services" class="agency-row" aria-labelledby="services-title">
-        <h2 id="services-title" tabindex="-1">Services</h2>
+        <h2 id="services-title" tabindex="-1">What we do</h2>
         <div>
-          <p class="agency-intro">We book the artists, produce the show and host it through the final set.</p>
-          <dl class="service-list">
-            <dt>Talent management &amp; booking</dt><dd>Artist representation, bookings and brand collaborations.</dd>
-            <dt>Music events &amp; TV shows</dt><dd>Lineup curation, show production and event hosting.</dd>
-            <dt>Music &amp; video production</dt><dd>Track production and music video production.</dd>
-            <dt>Music label &amp; publishing</dt><dd>Music releases and publishing through World of Vibes.</dd>
-          </dl>
+          <p class="agency-intro">Some projects start with a voice note. Others start with an empty room and a date. We bring the artists, the stage and the right people together so the idea can find its crowd.</p>
+          <a class="more-link" href="/services/" aria-label="More about our services">More <span aria-hidden="true">↗</span></a>
         </div>
       </section>
       <section id="brands" class="agency-row" aria-labelledby="brands-title">
         <h2 id="brands-title" tabindex="-1">Brands we’ve worked with</h2>
-        <ul class="brand-list" aria-label="Brand partners">
-          <li>Sunburn</li><li>NH7</li><li>BookMyShow</li><li>District</li>
-          <li>T-Series</li><li>Zee TV</li><li>Spinnin’ Records</li><li>Warner</li>
-          <li>Sony</li><li>Universal</li><li>Gully Gang</li><li>Colors</li><li>Jio</li>
-        </ul>
+        <div>
+          <ul class="brand-list" aria-label="Partner logos">
+            <li><img src="assets/partners/warner-music-india.webp" loading="lazy" alt="Warner Music India"></li>
+            <li><img src="assets/partners/sunburn.webp" loading="lazy" alt="Sunburn"></li>
+            <li><img src="assets/partners/t-series.webp" loading="lazy" alt="T-Series"></li>
+            <li><img src="assets/partners/bigg-boss-marathi.webp" loading="lazy" alt="Bigg Boss Marathi"></li>
+            <li><img src="assets/partners/gq.webp" loading="lazy" alt="GQ"></li>
+            <li><img src="assets/partners/sagarika.webp" loading="lazy" alt="Sagarika"></li>
+            <li><img src="assets/partners/believe.webp" loading="lazy" alt="Believe"></li>
+            <li><img src="assets/partners/bhadipa.webp" loading="lazy" alt="BhaDiPa"></li>
+            <li><img src="assets/partners/jio-studios.webp" loading="lazy" alt="Jio Studios"></li>
+            <li><img src="assets/partners/nws-music-group.webp" loading="lazy" alt="NWS Music Group"></li>
+            <li><img src="assets/partners/spinnin-records.webp" loading="lazy" alt="Spinnin’ Records"></li>
+            <li><img src="assets/partners/mtv.webp" loading="lazy" alt="MTV"></li>
+            <li><img src="assets/partners/saregama.webp" loading="lazy" alt="Saregama"></li>
+            <li><img src="assets/partners/zee-marathi.webp" loading="lazy" alt="Zee Marathi"></li>
+            <li><img src="assets/partners/team-innovation.webp" loading="lazy" alt="Team Innovation"></li>
+          </ul>
+          <p class="other-brands">Also with NH7, BookMyShow, District, Zee TV, Sony, Universal, Gully Gang, Colors and Jio.</p>
+        </div>
+      </section>
+      <section id="articles" class="agency-row" aria-labelledby="articles-title">
+        <h2 id="articles-title" tabindex="-1">Articles</h2>
+        <div class="story-grid">
+          <a href="/articles/mvp-festival-pune/"><img src="assets/mvp-front-row.webp" loading="lazy" width="1320" height="880" alt=""><span>Festival photography</span><h3>Pune, from the front row</h3></a>
+          <a href="/articles/marathi-on-the-dance-floor/"><img src="assets/kratex-portrait.webp" loading="lazy" width="800" height="800" alt=""><span>Artist profile</span><h3>Marathi on the dance floor</h3></a>
+          <a href="/articles/booking-a-live-act/"><img src="assets/mvp-stage-smoke.webp" loading="lazy" width="1320" height="880" alt=""><span>Booking notes</span><h3>Before you book a live act</h3></a>
+        </div>
       </section>
       <section id="booking" class="agency-row" aria-labelledby="booking-title">
         <h2 id="booking-title" tabindex="-1">Talent booking</h2>

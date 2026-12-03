@@ -3,5 +3,5 @@ deployment:
   tasks:
     - export DEPLOYPATH="$HOME/stagging.worldofvibes.com"
     - /bin/test -d "$DEPLOYPATH"
-    - /bin/cp -R public/assets "$DEPLOYPATH/"
+    - /bin/cp -R public/assets public/services public/articles public/contact "$DEPLOYPATH/"
     - /bin/cp public/styles.css public/index.html "$DEPLOYPATH/"
