@@ -31,7 +31,7 @@
   function render(moveFocus) {
     const route = location.hash.slice(1);
 
-    const target = route ? document.getElementById(route) : home;
+    const target = route ? document.getElementById(route === "work" ? "projects" : route) : home;
     const section = target && target.matches(".agency-row, .release-project") ? target : null;
     const view = views.includes(target) ? target : home;
     for (const item of views) item.hidden = item !== view;
