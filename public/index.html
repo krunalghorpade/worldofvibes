@@ -8,24 +8,35 @@
   <title>World of Vibes — Artists &amp; Live Events</title>
   <meta name="description" content="Explore the World of Vibes artist roster and get in touch for artist bookings, live events and music production.">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=5047337d38">
-  <script defer src="assets/roster.js?v=9cc0da081f"></script>
+  <link rel="stylesheet" href="styles.css?v=0ffd2afcbc">
+  <script defer src="assets/roster.js?v=ed785edbcf"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Skip to artist content</a>
+  <a class="skip" href="#main">Skip to main content</a>
   <header class="masthead">
     <div class="still still-room"><img src="assets/film-room.webp" alt="" width="1080" height="608"></div>
     <div class="still still-booth"><img src="assets/film-booth.webp" alt="" width="1080" height="608"></div>
-    <a class="brand" href="#kratex" aria-label="World of Vibes home">
+    <a class="brand" href="#home" aria-label="World of Vibes home">
       <img src="assets/world-of-vibes.png" alt="World of Vibes" width="500" height="73">
       <span>Artists &amp; live events</span>
     </a>
     <a class="index-link" href="#artists">Index <span aria-hidden="true">↗</span></a>
   </header>
   <main id="main" tabindex="-1">
+    <section class="home" id="home" aria-labelledby="reel-title" data-view>
+      <video class="reel" controls muted loop playsinline preload="none" poster="assets/crowd.webp" aria-labelledby="reel-title">
+        <source src="assets/live-event-reel.mp4" type="video/mp4">
+        <a href="assets/live-event-reel.mp4">Watch the event reel</a>
+      </video>
+      <div class="reel-footer">
+        <h1 id="reel-title" tabindex="-1">Live event reel</h1>
+        <a href="#work">Selected work ↓</a>
+        <a href="mailto:Rock@worldofvibes.com?subject=Talent%20booking">Book talent ↗</a>
+      </div>
+    </section>
     <article class="feature" id="kratex" aria-labelledby="kratex-title" data-view>
       <div class="frame">
-        <img class="portrait" src="assets/kratex-portrait.webp" width="800" height="800" fetchpriority="high" alt="Kratex with his hands behind his neck">
+        <img class="portrait" src="assets/kratex-portrait.webp" width="800" height="800" loading="lazy" alt="Kratex with his hands behind his neck">
         <div class="frame-info">
           <div class="feature-head">
             <p class="number" aria-label="Artist 1 of 3">01 / 03</p>
@@ -108,21 +119,45 @@
         <li><a href="#raavana"><span class="index-num">02</span><img src="assets/raavana.webp" width="500" height="500" loading="lazy" alt=""><span class="index-name">Raavana Live</span><span class="index-genre">Percussion</span><span aria-hidden="true">↗</span></a></li>
         <li><a href="#darksidez"><span class="index-num">03</span><img src="assets/darksidez.webp" width="500" height="500" loading="lazy" alt=""><span class="index-name">Darksidez</span><span class="index-genre">Bollytech</span><span aria-hidden="true">↗</span></a></li>
       </ol>
-      <div class="agency">
-        <section id="services" aria-labelledby="services-title">
-          <h2 id="services-title" tabindex="-1">Services</h2>
-          <dl class="service-list">
-            <dt>Artist management</dt><dd>Bookings, brand collaborations and creative direction.</dd>
-            <dt>Live events</dt><dd>Concert planning, talent curation and stage production.</dd>
-            <dt>Music production</dt><dd>Music and video production for releases and live shows.</dd>
-          </dl>
-        </section>
-        <section id="booking" aria-labelledby="booking-title">
-          <h2 id="booking-title" tabindex="-1">Bookings</h2>
-          <a href="mailto:Rock@worldofvibes.com">Rock@worldofvibes.com ↗</a>
-        </section>
-      </div>
     </section>
+    <div class="agency">
+      <section id="work" class="agency-row" aria-labelledby="work-title">
+        <h2 id="work-title" tabindex="-1">Selected work</h2>
+        <ul class="work-list">
+          <li><h3>MVP Music Festival</h3><p>The festival sold out and aired on television.</p></li>
+          <li><h3>Spinnin’ Records</h3><p>World of Vibes produced and published a track that reached more than 100 million views and received an international release on Spinnin’ Records.</p></li>
+          <li><h3>Vatavran House Music</h3></li>
+          <li><h3>Fakta House</h3></li>
+        </ul>
+      </section>
+      <section id="services" class="agency-row" aria-labelledby="services-title">
+        <h2 id="services-title" tabindex="-1">Services</h2>
+        <div>
+          <p class="agency-intro">We book the artists, produce the show and host it through the final set.</p>
+          <dl class="service-list">
+            <dt>Talent management &amp; booking</dt><dd>Artist representation, bookings and brand collaborations.</dd>
+            <dt>Music events &amp; TV shows</dt><dd>Lineup curation, show production and event hosting.</dd>
+            <dt>Music &amp; video production</dt><dd>Track production and music video production.</dd>
+            <dt>Music label &amp; publishing</dt><dd>Music releases and publishing through World of Vibes.</dd>
+          </dl>
+        </div>
+      </section>
+      <section id="brands" class="agency-row" aria-labelledby="brands-title">
+        <h2 id="brands-title" tabindex="-1">Brands we’ve worked with</h2>
+        <ul class="brand-list" aria-label="Brand partners">
+          <li>Sunburn</li><li>NH7</li><li>BookMyShow</li><li>District</li>
+          <li>T-Series</li><li>Zee TV</li><li>Spinnin’ Records</li><li>Warner</li>
+          <li>Sony</li><li>Universal</li><li>Gully Gang</li><li>Colors</li><li>Jio</li>
+        </ul>
+      </section>
+      <section id="booking" class="agency-row" aria-labelledby="booking-title">
+        <h2 id="booking-title" tabindex="-1">Talent booking</h2>
+        <div class="booking-links">
+          <a href="mailto:Rock@worldofvibes.com?subject=Talent%20booking">Rock@worldofvibes.com ↗</a>
+          <a href="#artists">Explore the artist roster ↗</a>
+        </div>
+      </section>
+    </div>
   </main>
 </body>
 </html>
