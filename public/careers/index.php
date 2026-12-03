@@ -76,7 +76,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <title>Careers — World of Vibes</title>
   <meta name="description" content="Apply to work with World of Vibes in artist management, events, music and production.">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css?v=09f28bb01e">
+  <link rel="stylesheet" href="/styles.css?v=045b478985">
   <script defer src="/assets/reveal.js?v=24f432345e"></script>
 </head>
 <body class="inner-page careers-page">

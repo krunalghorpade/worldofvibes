@@ -1,7 +1,5 @@
 (() => {
-  const views = Array.from(document.querySelectorAll("[data-view]"));
   const home = document.querySelector("#home");
-  const agency = document.querySelector(".agency");
   const films = Array.from(document.querySelectorAll("video"));
   const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
   const visibleFilms = new Set();
@@ -24,22 +22,23 @@
   });
   films.forEach(film => observer.observe(film));
 
+  const legacyPages = new Map([
+    ["artists", "/artists/"], ["articles", "/articles/"], ["projects", "/projects/"],
+    ["kratex", "/artists/kratex/"], ["raavana", "/artists/raavana-live/"], ["darksidez", "/artists/darksidez/"]
+  ]);
+
   function render(moveFocus) {
     const route = location.hash.slice(1);
 
-    if (["artists", "articles", "projects"].includes(route)) {
-      location.replace("/" + route + "/");
+    if (legacyPages.has(route)) {
+      location.replace(legacyPages.get(route));
       return;
     }
     const aliases = { booking: "connect", work: "projects" };
     const target = document.getElementById(aliases[route] || route) || home;
     const section = target && target.matches(".agency-row, .release-project, #connect") ? target : null;
-    const view = views.includes(target) ? target : home;
-    for (const item of views) item.hidden = item !== view;
-    document.body.classList.toggle("home-view", view === home);
-    agency.hidden = view !== home;
-    const title = section ? section.querySelector("h2, h3") : view.querySelector("h1");
-    document.title = view === home && !section ? "World of Vibes — Artists & Live Events" : title.textContent + " — World of Vibes";
+    const title = section ? section.querySelector("h2, h3") : home.querySelector("h1");
+    document.title = section ? title.textContent + " — World of Vibes" : "World of Vibes — Artists & Live Events";
     if (moveFocus) title.focus({ preventScroll: true });
     if (section) section.scrollIntoView();
     else window.scrollTo(0, 0);
