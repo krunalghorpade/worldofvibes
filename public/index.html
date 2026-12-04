@@ -8,7 +8,8 @@
   <title>World of Vibes — Artists &amp; Live Events</title>
   <meta name="description" content="Explore the World of Vibes artist roster and get in touch for artist bookings, live events and music production.">
   <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="styles.css?v=045b478985">
+  <link rel="preload" href="/assets/barlow-light-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=572b538760">
   <script defer src="assets/roster.js?v=3c9f3f8c14"></script>
   <script defer src="/assets/reveal.js?v=24f432345e"></script>
 </head>
@@ -17,24 +18,32 @@
   <header class="masthead">
     <a class="brand" href="#home" aria-label="World of Vibes home">
       <img src="/assets/world-of-vibes.svg" alt="World of Vibes" width="1282" height="162">
-      <span>Artists &amp; live events</span>
     </a>
-    <nav class="mast-nav" aria-label="Main"><a href="/projects/">PROJECTS</a><a href="/artists/">ARTISTS</a><a href="/articles/">ARTICLES</a><a href="/careers/">CAREERS</a><a href="/contact/">CONTACT</a></nav>
+    <nav class="mast-nav" aria-label="Main"><a href="/projects/">PROJECTS</a><a href="/artists/">ARTISTS</a><a href="/articles/">ARTICLES</a><a href="/about/">ABOUT US</a><a href="/careers/">CAREERS</a><a href="/contact/">CONTACT</a></nav>
   </header>
   <main id="main" tabindex="-1">
     <section class="home" id="home" aria-labelledby="reel-title">
       <div class="reel-frame">
-        <video class="reel" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="assets/mvp-festival-crowd.webp" aria-labelledby="reel-title">
-          <source src="assets/mvp-festival-pune-2025.mp4" type="video/mp4">
+        <video class="reel" muted loop playsinline disablepictureinpicture disableremoteplayback preload="none" poster="assets/mvp-festival-crowd.webp" aria-label="Live footage from MVP Music Festival in Pune">
+          <source src="assets/mvp-festival-pune-2025.mp4?v=stage-cut" type="video/mp4">
         </video>
+        <h1 class="hero-line" id="reel-title" tabindex="-1">From Concept to Stage - We Make it Happen</h1>
       </div>
       <div class="reel-footer">
-        <h1 id="reel-title" tabindex="-1">MVP Festival 2025</h1>
+        <p>MVP Festival 2025</p>
         <a href="/projects/">Projects ↓</a>
         <a href="mailto:Rock@worldofvibes.com?subject=Talent%20booking">Book talent ↗</a>
       </div>
     </section>
     <div class="agency">
+      <section id="about" class="agency-row about-preview" aria-labelledby="about-title">
+        <div>
+          <h2 id="about-title" tabindex="-1">About us</h2>
+          <p class="agency-intro">We’re a music agency from Kolhapur. We work with artists in the studio, on the road and on the festival stages we build for them.</p>
+          <a class="more-link" href="/about/">Meet World of Vibes <span aria-hidden="true">↗</span></a>
+        </div>
+        <img src="/assets/mvp-dj-booth.webp" width="850" height="567" loading="lazy" alt="A DJ at the MVP Music Festival booth, framed by green stage lights">
+      </section>
       <section id="projects" class="agency-row project-index" aria-labelledby="work-title">
         <div class="project-heading"><h2 id="work-title" tabindex="-1"><span id="work">Projects</span></h2><a href="/projects/">All projects ↗</a></div>
         <ul class="project-grid">
@@ -84,7 +93,6 @@
         <div>
           <p class="agency-intro">Some projects start with a voice note. Others start with an empty room and a date. We bring the artists, the stage and the right people together so the idea can find its crowd.</p>
           <a class="more-link" href="/services/" aria-label="More about our services">More <span aria-hidden="true">↗</span></a>
-          <a class="more-link agency-about" href="/about/">About us ↗</a>
         </div>
       </section>
       <section id="brands" class="agency-row" aria-labelledby="brands-title">

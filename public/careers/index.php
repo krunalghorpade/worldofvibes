@@ -76,14 +76,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <title>Careers — World of Vibes</title>
   <meta name="description" content="Apply to work with World of Vibes in artist management, events, music and production.">
   <link rel="icon" href="/assets/favicon.png" type="image/png">
-  <link rel="stylesheet" href="/styles.css?v=045b478985">
+  <link rel="stylesheet" href="/styles.css?v=572b538760">
   <script defer src="/assets/reveal.js?v=24f432345e"></script>
 </head>
 <body class="inner-page careers-page">
   <a class="skip" href="#main">Skip to main content</a>
   <header class="page-header">
     <a href="/" aria-label="World of Vibes home"><img src="/assets/world-of-vibes.svg" width="1282" height="162" alt="World of Vibes"></a>
-    <nav aria-label="Main"><a href="/projects/">PROJECTS</a><a href="/artists/">ARTISTS</a><a href="/articles/">ARTICLES</a><a href="/careers/" aria-current="page">CAREERS</a><a href="/contact/">CONTACT</a></nav>
+    <nav aria-label="Main"><a href="/projects/">PROJECTS</a><a href="/artists/">ARTISTS</a><a href="/articles/">ARTICLES</a><a href="/about/">ABOUT US</a><a href="/careers/" aria-current="page">CAREERS</a><a href="/contact/">CONTACT</a></nav>
   </header>
   <main id="main" tabindex="-1">
     <header class="listing-mast"><h1>Careers</h1><p>Work with the team behind the artists,<br>the releases and the shows.</p></header>
